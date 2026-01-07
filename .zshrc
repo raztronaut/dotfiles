@@ -77,7 +77,7 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting npm brew macos vscode)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -109,6 +109,13 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+
+# Custom User Aliases
+# -------------------
+# alias nrd="npm run dev"  # (Included in npm plugin, but here is how you do it)
+# alias gs="git status"    # (Included in git plugin)
+alias c="clear"
+alias myip="curl ifconfig.me"
 alias ls="eza --icons=always"
 alias ll="eza --icons=always --long --header --git"
 alias la="eza --icons=always --long --header --git --all"
@@ -123,3 +130,5 @@ eval "$(thefuck --alias)"
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+eval $(thefuck --alias)
