@@ -10,12 +10,13 @@ function copy-context() {
 
   echo "Generating context for: $target_dir"
   
-  {
+  # Use a subshell to group commands for pbcopy
+  (
     echo "Directory Structure:"
-    echo "```"
+    echo '```'
     tree -L 2 -I 'node_modules|.git|.next|dist|build|coverage' "$target_dir"
-    echo "```"
-  } | pbcopy
+    echo '```'
+  ) | pbcopy
 
   echo "✅ Context copied to clipboard!"
 }
