@@ -116,6 +116,7 @@ source $ZSH/oh-my-zsh.sh
 # alias gs="git status"    # (Included in git plugin)
 alias c="clear"
 alias myip="curl ifconfig.me"
+alias glog="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 alias ls="eza --icons=always"
 alias ll="eza --icons=always --long --header --git"
 alias la="eza --icons=always --long --header --git --all"
