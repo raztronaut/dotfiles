@@ -15,6 +15,14 @@
 | **Git** | | |
 | Git | `glog` | View colorful commit graph |
 | Git | `gs` | Git status |
+| Git | `lazygit` / `lg` | Open UI for Git |
+| **Plugins** | | |
+| npm | `nrd` | `npm run dev` |
+| npm | `ni` | `npm install` |
+| brew | `bubu` | `brew update && brew upgrade` |
+| macos | `showfiles` | Show hidden files in Finder |
+| macos | `hidefiles` | Hide hidden files in Finder |
+| vscode | `vsc` | Open VS Code |
 | **AI** | | |
 | Context | `copy-context` | Copy clean project tree to clipboard |
 | **System** | | |

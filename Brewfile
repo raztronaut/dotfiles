@@ -19,6 +19,7 @@ brew "icu4c@76", link: true
 brew "ios-deploy"
 brew "jackett", restart_service: :changed
 brew "jq"
+brew "lazygit"
 brew "mise"
 brew "node"
 brew "mpv"
