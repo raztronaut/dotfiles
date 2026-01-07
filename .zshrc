@@ -143,5 +143,4 @@ eval "$(thefuck --alias)"
 
 eval $(thefuck --alias)
 
-# Bind TAB to accept autosuggestions (Must be after fzf)
-bindkey '^I' autosuggest-accept
+
