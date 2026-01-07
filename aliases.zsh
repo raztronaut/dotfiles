@@ -13,3 +13,7 @@ alias la="eza --icons=always --long --header --git --all"
 # Modern Stack (2025)
 alias y="yazi"
 alias brew-dump="brew bundle dump --file=~/Developer/dotfiles/Brewfile --force"
+
+# Documentation
+alias help-me="bat ~/Developer/dotfiles/docs/CHEATSHEET.md"
+alias manual="bat ~/Developer/dotfiles/docs/MANUAL.md"
