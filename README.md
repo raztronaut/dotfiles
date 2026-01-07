@@ -23,6 +23,7 @@ Ensure you have the following installed:
 - [gh](https://cli.github.com/) (GitHub CLI)
 - [tldr](https://tldr.sh/) (Simplified man pages)
 - [thefuck](https://github.com/nvbn/thefuck) (Command corrector)
+- [lazygit](https://github.com/jesseduffield/lazygit) (Terminal Git UI)
 - [ripgrep](https://github.com/BurntSushi/ripgrep) (Search)
 - [fd](https://github.com/sharkdp/fd) (Find)
 - [mise](https://mise.jdx.dev/) (Env Manager)
