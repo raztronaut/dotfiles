@@ -23,6 +23,11 @@ Ensure you have the following installed:
 - [gh](https://cli.github.com/) (GitHub CLI)
 - [tldr](https://tldr.sh/) (Simplified man pages)
 - [thefuck](https://github.com/nvbn/thefuck) (Command corrector)
+- [ripgrep](https://github.com/BurntSushi/ripgrep) (Search)
+- [fd](https://github.com/sharkdp/fd) (Find)
+- [mise](https://mise.jdx.dev/) (Env Manager)
+- [yazi](https://yazi-rs.github.io/) (File Manager)
+- [tree](https://oldmanprogrammer.net/source.php?dir=projects/tree) (Directory Listing)
 
 ### 2. Setup
 To replicate this setup on a new machine:
@@ -44,5 +49,8 @@ To replicate this setup on a new machine:
     ```
 
 ## Structure
-- `.zshrc`: Main shell configuration (plugins, aliases, path exports).
+- `.zshrc`: Main shell configuration (sources other files).
 - `.p10k.zsh`: Powerlevel10k theme configuration (visuals, icons).
+- `aliases.zsh`: Custom aliases and overrides.
+- `functions.zsh`: Custom helper functions (e.g., `copy-context`).
+- `Brewfile`: Homebrew package snapshot for reproducibility.
