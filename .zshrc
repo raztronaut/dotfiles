@@ -116,5 +116,10 @@ alias la="eza --icons=always --long --header --git --all"
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
 
+# Productivity Tools
+eval "$(zoxide init zsh)"
+source <(fzf --zsh)
+eval "$(thefuck --alias)"
+
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
