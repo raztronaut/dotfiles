@@ -111,24 +111,7 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-# Custom User Aliases
-# -------------------
-# alias nrd="npm run dev"  # (Included in npm plugin, but here is how you do it)
-# alias gs="git status"    # (Included in git plugin)
-alias c="clear"
-alias myip="curl ifconfig.me"
-alias glog="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 
-# Modern Replacements
-alias cat="bat"
-# Colorize --help Output
-# (Disabled: Global aliases interfere with OMZ scripts)
-# alias -g -- -h='-h 2>&1 | bat --language=help --style=plain'
-# alias -g -- --help='--help 2>&1 | bat --language=help --style=plain'
-
-alias ls="eza --icons=always"
-alias ll="eza --icons=always --long --header --git"
-alias la="eza --icons=always --long --header --git --all"
 
 
 test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
@@ -137,6 +120,11 @@ test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell
 eval "$(zoxide init zsh)"
 source <(fzf --zsh)
 eval "$(thefuck --alias)"
+eval "$(mise activate zsh)"
+
+# Modular Configs
+[ -f ~/Developer/dotfiles/aliases.zsh ] && source ~/Developer/dotfiles/aliases.zsh
+[ -f ~/Developer/dotfiles/functions.zsh ] && source ~/Developer/dotfiles/functions.zsh
 
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
