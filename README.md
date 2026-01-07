@@ -17,6 +17,7 @@ Ensure you have the following installed:
 - [Powerlevel10k](https://github.com/romkatv/powerlevel10k)
 - [uv](https://github.com/astral/uv) (for Python management)
 - [eza](https://github.com/eza-community/eza) (Modern ls replacement)
+- [bat](https://github.com/sharkdp/bat) (Modern cat replacement)
 - [zoxide](https://github.com/ajeetdsouza/zoxide) (Smarter cd)
 - [fzf](https://github.com/junegunn/fzf) (Fuzzy Finder)
 - [gh](https://cli.github.com/) (GitHub CLI)

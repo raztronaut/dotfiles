@@ -117,6 +117,13 @@ source $ZSH/oh-my-zsh.sh
 alias c="clear"
 alias myip="curl ifconfig.me"
 alias glog="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+
+# Modern Replacements
+alias cat="bat"
+# Colorize --help Output
+alias -g -- -h='-h 2>&1 | bat --language=help --style=plain'
+alias -g -- --help='--help 2>&1 | bat --language=help --style=plain'
+
 alias ls="eza --icons=always"
 alias ll="eza --icons=always --long --header --git"
 alias la="eza --icons=always --long --header --git --all"
