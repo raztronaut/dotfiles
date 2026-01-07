@@ -83,6 +83,9 @@ source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
+# Bind TAB to accept autosuggestions
+bindkey '^I' autosuggest-accept
+
 # export MANPATH="/usr/local/man:$MANPATH"
 
 # You may need to manually set your language environment
