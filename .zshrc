@@ -83,8 +83,6 @@ source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
-# Bind TAB to accept autosuggestions
-bindkey '^I' autosuggest-accept
 
 # export MANPATH="/usr/local/man:$MANPATH"
 
@@ -144,3 +142,6 @@ eval "$(thefuck --alias)"
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
 eval $(thefuck --alias)
+
+# Bind TAB to accept autosuggestions (Must be after fzf)
+bindkey '^I' autosuggest-accept
