@@ -132,3 +132,5 @@ eval "$(mise activate zsh)"
 eval $(thefuck --alias)
 
 
+export ANTHROPIC_BASE_URL="http://localhost:8080"
+export ANTHROPIC_API_KEY="test"
