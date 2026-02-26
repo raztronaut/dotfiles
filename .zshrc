@@ -129,8 +129,15 @@ eval "$(mise activate zsh)"
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-eval $(thefuck --alias)
+# eval $(thefuck --alias)
 
 
 export ANTHROPIC_BASE_URL="http://localhost:8080"
 export ANTHROPIC_API_KEY="test"
+
+# OpenClaw Completion
+if [ ! -f ~/.openclaw_completion.zsh ]; then
+  openclaw completion --shell zsh 2>/dev/null > ~/.openclaw_completion.zsh
+fi
+source ~/.openclaw_completion.zsh
+export PATH="$HOME/.local/bin:$PATH"
