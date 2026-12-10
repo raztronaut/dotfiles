@@ -6,9 +6,15 @@ alias glog="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset
 
 # Modern Replacements
 alias cat="bat"
-alias ls="eza --icons=always"
-alias ll="eza --icons=always --long --header --git"
-alias la="eza --icons=always --long --header --git --all"
+if [[ -t 1 ]]; then
+  alias ls="eza --icons=always"
+  alias ll="eza --icons=always --long --header --git"
+  alias la="eza --icons=always --long --header --git --all"
+else
+  alias ls="eza"
+  alias ll="eza --long --header"
+  alias la="eza --long --header --all"
+fi
 
 # Modern Stack (2025)
 alias y="yazi"

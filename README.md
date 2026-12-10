@@ -55,3 +55,20 @@ To replicate this setup on a new machine:
 - `aliases.zsh`: Custom aliases and overrides.
 - `functions.zsh`: Custom helper functions (e.g., `copy-context`).
 - `Brewfile`: Homebrew package snapshot for reproducibility.
+
+## How it's linked (10 Dec 2026)
+
+This repo is the live config. The home-folder files are links into it:
+
+```sh
+ln -sf ~/Developer/dotfiles/.zshrc ~/.zshrc
+ln -sf ~/Developer/dotfiles/.zshenv ~/.zshenv
+ln -sf ~/Developer/dotfiles/.zprofile ~/.zprofile
+ln -sf ~/Developer/dotfiles/.p10k.zsh ~/.p10k.zsh
+```
+
+`aliases.zsh` and `functions.zsh` are sourced from here by `.zshrc`.
+
+Nothing secret is in this repo. Machine-specific lines (agent keys from 1Password, the 1Password account) go in `~/.zshenv.local`, which `.zshenv` sources and git ignores.
+
+Global Node comes from mise: `mise use -g node@lts`. Projects that pin a version override it.
